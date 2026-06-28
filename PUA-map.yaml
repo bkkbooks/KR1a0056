@@ -1,0 +1,39 @@
+text_id: KR1a0056
+total_unique: 35
+total_occurrences: 183
+entries:
+- {kr: KR0004, char: 􅀄, codepoint: U+105004, count: 1}
+- {kr: KR0056, char: 􅀸, codepoint: U+105038, count: 1}
+- {kr: KR0072, char: 􅁈, codepoint: U+105048, count: 1}
+- {kr: KR0077, char: 􅁍, codepoint: U+10504D, count: 3}
+- {kr: KR0105, char: 􅁩, codepoint: U+105069, count: 2}
+- {kr: KR0126, char: 􅁾, codepoint: U+10507E, count: 1}
+- {kr: KR0129, char: 􅂁, codepoint: U+105081, count: 2}
+- {kr: KR0143, char: 􅂏, codepoint: U+10508F, count: 7}
+- {kr: KR0161, char: 􅂡, codepoint: U+1050A1, count: 1}
+- {kr: KR0178, char: 􅂲, codepoint: U+1050B2, count: 1}
+- {kr: KR0180, char: 􅂴, codepoint: U+1050B4, count: 1}
+- {kr: KR0191, char: 􅂿, codepoint: U+1050BF, count: 2}
+- {kr: KR0192, char: 􅃀, codepoint: U+1050C0, count: 2}
+- {kr: KR0245, char: 􅃵, codepoint: U+1050F5, count: 1}
+- {kr: KR0249, char: 􅃹, codepoint: U+1050F9, count: 7}
+- {kr: KR0264, char: 􅄈, codepoint: U+105108, count: 16}
+- {kr: KR0268, char: 􅄌, codepoint: U+10510C, count: 1}
+- {kr: KR0272, char: 􅄐, codepoint: U+105110, count: 1}
+- {kr: KR0301, char: 􅄭, codepoint: U+10512D, count: 1}
+- {kr: KR0310, char: 􅄶, codepoint: U+105136, count: 1}
+- {kr: KR0312, char: 􅄸, codepoint: U+105138, count: 2}
+- {kr: KR0315, char: 􅄻, codepoint: U+10513B, count: 1}
+- {kr: KR0357, char: 􅅥, codepoint: U+105165, count: 6}
+- {kr: KR0433, char: 􅆱, codepoint: U+1051B1, count: 98}
+- {kr: KR0498, char: 􅇲, codepoint: U+1051F2, count: 2}
+- {kr: KR0520, char: 􅈈, codepoint: U+105208, count: 1}
+- {kr: KR0568, char: 􅈸, codepoint: U+105238, count: 1}
+- {kr: KR0603, char: 􅉛, codepoint: U+10525B, count: 7}
+- {kr: KR0771, char: 􅌃, codepoint: U+105303, count: 1}
+- {kr: KR0837, char: 􅍅, codepoint: U+105345, count: 2}
+- {kr: KR0988, char: 􅏜, codepoint: U+1053DC, count: 2}
+- {kr: KR1100, char: 􅑌, codepoint: U+10544C, count: 2}
+- {kr: KR1203, char: 􅒳, codepoint: U+1054B3, count: 1}
+- {kr: KR1498, char: 􅗚, codepoint: U+1055DA, count: 2}
+- {kr: KR3726, char: 􅺎, codepoint: U+105E8E, count: 2}
